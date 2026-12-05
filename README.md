@@ -38,8 +38,8 @@ Ante cualquier error o sugerencia, por favor, contáctame en mi correo: [diego.m
 | Lab 09 | [🌐 Aplicación de recetas de comida](/labo09/README.md) | ✅ |
 | Lab 10a | [🚀 Implementación básica de Navegación en Jetpack Compose](/labo10a/README.md) | ✅ |
 | Lab 10b | [🍽️ Continuación aplicación de recetas: Navegación a los detalles de categoría](/labo10b/README.md) | ✅ |
-| Lab 11a | 🛠️ Preparación del proyecto para trabajar con ROOM [**Próximamente**]  |  |
-| Lab 11b | 🚀 Aplicación de lista de deseos básica con Scaffold y Floating Action Button [**Próximamente**]  | ✅ |
+| Lab 11a | [🛠️ Preparación del proyecto para trabajar con ROOM](/labo11a/README.md) |  |
+| Lab 11b | [🚀 Aplicación de lista de deseos básica con Scaffold y Floating Action Button](/labo11b/README.md) | ✅ |
 | Lab 11c | 📱 Aplicación Lista de deseos con `Room Database` [**Próximamente**]  |✅ |
 | Lab 12a | 🚀 Conexión entre Android y `Firebase` (`Firestore`) [**Próximamente**]  |✅ |
 | Lab 12b | 🔥 App de Recetas de cocina y `Firebase` (`Firestore`) [**Próximamente**]  |✅ |
